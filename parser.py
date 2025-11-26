@@ -20,9 +20,21 @@ class ZillowParser:
             html_content (str): Raw HTML from Zillow page
         """
         self.html = html_content
-        self.soup = BeautifulSoup(html_content, 'lxml')
+        self.soup = BeautifulSoup(html_content, 'html')
         self.properties = []
+        self.export_soup_to_file()
+    
+    def export_soup_to_file(self, filename: str = 'parsed_soup.html') -> None:
+        """
+        Export the BeautifulSoup object to an HTML file
         
+        Args:
+            filename (str): Output filename (default: 'parsed_soup.html')
+        """
+        with open(filename, 'w', encoding='utf-8') as f:
+            f.write(self.soup.prettify())
+        print(f"✅ Exported soup to {filename}")
+
     def extract_json_data(self) -> Optional[Dict]:
         """
         Extract JSON data from __NEXT_DATA__ script tag
