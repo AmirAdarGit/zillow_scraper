@@ -4,7 +4,7 @@ Configuration file for Nimble API credentials and settings
 """
 
 # Nimble API credentials - Using Base64 token directly
-NIMBLE_BASE64_TOKEN = "YWNjb3VudC1zY3JhcGluZ19lbmdpbmVlcl9ob21lX3Rlc3QtcGlwZWxpbmUtemlsbG93X3BpcGVsaW5lOnJPMTEzbm44MDhCbg=="
+NIMBLE_BASE64_TOKEN = ""
 # ☝️ REPLACE THIS with the FULL Base64 token from your dashboard
 
 NIMBLE_API_URL = "https://api.webit.live/api/v1/realtime/web"
